@@ -4,3 +4,24 @@
     width: 500px;
     height: auto;
 }
+.btn {
+    border:none;
+    background-color: #ececec;
+    width:60px;
+    height:36px;
+    border-radius: 12px;
+}
+.btn:hover {
+    background-color: #dcdcdc;
+    font-weight:600;
+}
+.greeting {
+    display: inline-block;
+    font-size:20px;
+    font-weight:600;
+    background-color: purple;
+    color: #fff;
+    border-radius: 0 16px;
+    padding: 8px 16px;
+    
+}
